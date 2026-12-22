@@ -1,0 +1,9 @@
+# Private Tesla keys and local credentials must never enter source control.
+*.key
+*private*.pem
+*_secret*
+.env
+.env.*
+secrets/
+__pycache__/
+*.py[cod]
